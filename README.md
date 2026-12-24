@@ -1,6 +1,6 @@
 
 # █ Street Fighter 2 Champion Edition - Arcade
-# █ Native PC port for Windows - SPECIAL FULL WIDESCREEN
+# Native PC port for Windows - SPECIAL FULL WIDESCREEN
 **The project has just begun and is in the development phase ..**
 <br>
 <br>
